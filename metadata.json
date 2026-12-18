@@ -1,0 +1,6 @@
+{
+  "name": "Wave Velocity, Audible Spectrum & Speed of Sound Factors Studio",
+  "description": "Interactive bilingual physics simulation studio exploring wave velocity (v = fλ), acoustic spectrum, temperature & humidity effects on sound speed, multi-medium acoustic pulse races, and the vacuum bell-jar experiment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
